@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Travel website</title>
+    
     <style>
         *{
-            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
             padding: 0;
             margin: 0;
         }
@@ -16,7 +17,7 @@
         }
         .Hero{
             height: 100vh;
-            background-image: url(/download.jpg);
+            background-image: url(/254381.jpg);
             background-size: cover;
             background-position: center;
         }
@@ -62,7 +63,75 @@
         .nav-btn:hover{
             background-color: #fff;
         }
-
+        .hero-content{
+            height: calc(100vh - 90px);
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            padding: 0 10%;
+        }
+        .tag{
+            font-size: 20px;
+            letter-spacing: 4px;
+            color: #f4b942;
+            margin-bottom: 25px;
+        }
+        .hero-content h1{
+            font-size: 75px;
+            margin-bottom: 25px;
+        }
+        .hero-content h1 span{
+            color: #f4b942;
+        }
+        .hero-content p{
+            font-size: 35px;
+            color: #aaaaaa;
+            margin-bottom: 25px;
+            max-width: 500px;
+        }
+        .buttons{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .exp{
+            color: #222;
+            background: #f4b942;
+            padding: 16px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor:pointer;
+        }
+        .exp:hover{
+            background-color: #fff;
+        }
+        .disc{
+            color: #fff;
+            background: transparent;
+            border: 1px solid black;
+            border-radius: 5px;
+            cursor: pointer;
+            padding: 15px 25px;
+        }
+        .disc:hover{
+            color: black;
+            background: #fff;
+        }
+        /* mobile deign */
+        @media(max-width:768px){
+            nav{
+            padding: 0 5%;
+            } 
+            .nav-links{
+                display: none;
+            }
+            .logo{
+                font-size: 20px;
+            }
+            .nav-btn{
+                padding: 6px 12px;
+            }
+        }
     </style>
 </head>
 <body>
@@ -80,17 +149,19 @@
             <button class="nav-btn">book a trip</button>
             
         </nav>
-        //hero section start from here
+        <!-- hero section start from here  -->
         <div class="hero-content">
-            <h2>This is my Trip booking site</h2>
-            <h1>explore universe <br><span> the odineri</span></h1>
-            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minus natus provident neque totam, ullam animi magnam veritatis ut vero harum libero, sapiente iusto veniam laboriosam molestias numquam dolorum! Corporis, eaque.</p>
+            <h4 class="tag">This is my Trip booking site</h4>
+            <h1>explore universe <br><span> the ordinary</span></h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minus natus provident neque totam.</p>
             <div class="buttons">
-                <button> explore destination</button>
-                <button> discover</button>
+                <button class="exp"> explore destination</button>
+                <button class="disc"> discover</button>
             </div>
         </div>
         
     </section>
 </body>
 </html>
+
+<!-- <img src="./animation.svg" width="300"> -->
